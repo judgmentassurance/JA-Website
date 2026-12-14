@@ -1,0 +1,49 @@
+media:
+  input: files
+  output: /files
+content:
+  - name: documents
+    label: Framework documents
+    type: file
+    path: _data/documents.yml
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: One-line description
+        type: string
+      - name: doi
+        label: DOI (just the number, like 10.5281/zenodo.20139915)
+        type: string
+      - name: file
+        label: Or upload a PDF instead of a DOI
+        type: file
+      - name: url
+        label: Or any other link
+        type: string
+  - name: publications
+    label: Publications
+    type: file
+    path: _data/publications.yml
+    list: true
+    fields:
+      - name: outlet
+        label: Outlet
+        type: string
+        required: true
+      - name: year
+        label: Year
+        type: string
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: summary
+        label: One-line summary
+        type: string
+      - name: url
+        label: Link
+        type: string

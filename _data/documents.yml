@@ -1,0 +1,30 @@
+- title: Start Here
+  description: Where to begin, routed by role and question.
+  doi: 10.5281/zenodo.20139915
+- title: Executive Summary
+  description: The framework in brief, for leaders and boards.
+  doi: 10.5281/zenodo.20029489
+- title: Judgment Assurance Whitepaper
+  description: The founding paper and its argument.
+  doi: 10.5281/zenodo.18216166
+- title: JA Architecture
+  description: The five layers and the DROG actions in full.
+  doi: 10.5281/zenodo.20138997
+- title: JA Minimum Control Standard
+  description: The controls an organization must have in place.
+  doi: 10.5281/zenodo.20029971
+- title: JA Assessment and Evidence Guide
+  description: How to test whether those controls operate.
+  doi: 10.5281/zenodo.20030094
+- title: JA Adoption Pathway
+  description: A staged route from first inventory to governed judgment.
+  doi: 10.5281/zenodo.20138515
+- title: JA Maturity Model, Public Summary
+  description: Levels for benchmarking where an organization stands.
+  doi: 10.5281/zenodo.18446109
+- title: JA Underwriting Questionnaire
+  description: Structured questions for insurers and brokers.
+  doi: 10.5281/zenodo.18488063
+- title: JA Evidence Schema (JA-ES)
+  description: Machine-verifiable judgment records, schema and verifier.
+  doi: 10.5281/zenodo.21501112
