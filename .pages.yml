@@ -2,48 +2,107 @@ media:
   input: files
   output: /files
 content:
-  - name: documents
-    label: Framework documents
-    type: file
-    path: _data/documents.yml
+- name: cases
+  label: Liability Tracker
+  type: collection
+  path: _cases
+  filename: '{fields.anchor}.md'
+  view:
+    fields:
+    - index_name
+    - date
+    primary: index_name
+    sort:
+    - date
+    - index_name
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: index_name
+    label: Short name (shown in the index)
+    type: string
+    required: true
+  - name: title
+    label: Full case title
+    type: string
+    required: true
+  - name: doc_type
+    label: Document type (Complaint, Order, Opinion...)
+    type: string
+  - name: anchor
+    label: Link name (lowercase, no spaces, e.g. riveravtriad)
+    type: string
+    required: true
+  - name: court_line
+    label: Court, number and date line
+    type: string
+  - name: date
+    label: Date (sorts the tracker, newest first)
+    type: date
+    required: true
+  - name: happened
+    label: What Happened (leave a blank line between paragraphs; **bold**; [text](link))
+    type: text
+  - name: matters
+    label: Why It Matters
+    type: text
+  - name: relevance
+    label: JA Relevance
+    type: text
+  - name: sources
+    label: Sources
+    type: object
     list: true
     fields:
-      - name: title
-        label: Title
-        type: string
-        required: true
-      - name: description
-        label: One-line description
-        type: string
-      - name: doi
-        label: DOI (just the number, like 10.5281/zenodo.20139915)
-        type: string
-      - name: file
-        label: Or upload a PDF instead of a DOI
-        type: file
-      - name: url
-        label: Or any other link
-        type: string
-  - name: publications
-    label: Publications
+    - name: label
+      label: Label
+      type: string
+    - name: url
+      label: URL
+      type: string
+- name: documents
+  label: Framework documents
+  type: file
+  path: _data/documents.yml
+  list: true
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: One-line description
+    type: string
+  - name: doi
+    label: DOI (just the number, like 10.5281/zenodo.20139915)
+    type: string
+  - name: file
+    label: Or upload a PDF instead of a DOI
     type: file
-    path: _data/publications.yml
-    list: true
-    fields:
-      - name: outlet
-        label: Outlet
-        type: string
-        required: true
-      - name: year
-        label: Year
-        type: string
-      - name: title
-        label: Title
-        type: string
-        required: true
-      - name: summary
-        label: One-line summary
-        type: string
-      - name: url
-        label: Link
-        type: string
+  - name: url
+    label: Or any other link
+    type: string
+- name: publications
+  label: Publications
+  type: file
+  path: _data/publications.yml
+  list: true
+  fields:
+  - name: outlet
+    label: Outlet
+    type: string
+    required: true
+  - name: year
+    label: Year
+    type: string
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: summary
+    label: One-line summary
+    type: string
+  - name: url
+    label: Link
+    type: string

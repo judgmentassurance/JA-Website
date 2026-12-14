@@ -1,3 +1,6 @@
 title: Judgment Assurance
+collections:
+  cases:
+    output: false
 exclude:
   - README.md
