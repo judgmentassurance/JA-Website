@@ -24,7 +24,7 @@ matters: |
 
   PocketOS therefore illustrates a central problem in agentic AI governance: organizations are no longer governing only what AI systems may recommend. They increasingly must govern what those systems may do.
 relevance: |
-  PocketOS is principally a failure of the Define phase of the DROG framework.
+  PocketOS is principally a failure of the Define action of the DROG framework.
 
   Before an autonomous agent receives operational authority, the organization should define the decision and execution perimeter within which that authority may be exercised. For a coding agent performing staging work, that inquiry would include questions such as:
 

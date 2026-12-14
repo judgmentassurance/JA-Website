@@ -26,7 +26,7 @@ matters: |
 relevance: |
   Suppose a performance system flags an employee for discipline based on an apparent pattern of missed deadlines. A manager opens the report, clicks “approved,” and the employer issues a warning. If the decision is challenged, the approval screen shows that a human took part. It does not show whether the manager checked the underlying deadlines, accounted for an approved absence, spoke with a supervisor, or found other information supporting the warning.
 
-  Judgment Assurance addresses that gap through four connected functions: **Define** the review before decisions are made, **Record** the judgment as it happens, **Own** the authority to act on it, and **Guard** against the process becoming routine sign-off across decisions.
+  Judgment Assurance addresses that gap through four control actions: **Define** the review before decisions are made, **Record** the judgment as it happens, **Own** the authority to act on it, and **Guard** against the process becoming routine sign-off across decisions.
 
   **Define**. Before using the system, the organization would identify discipline and termination as decisions an automated output may inform but may not determine on its own. It would establish who reviews a flag, what information the reviewer should examine, and when the decision must be escalated. It would also adopt an operating rule for assessing when reliance is “primary.” That rule guides the process, but the output’s actual role in a particular decision still matters. The statute does not define the term, and an internal definition would not settle how a court or agency applies it.
 

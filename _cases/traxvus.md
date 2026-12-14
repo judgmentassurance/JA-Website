@@ -30,7 +30,7 @@ relevance: |
 
   Judgment Assurance treats institutional ignorance of where AI touches consequential decisions as a governance failure in its own right. Approved systems, formal human authority, and policies governing AI use do not establish that an organization can identify where AI-generated material actually entered a decision or what happened afterward.
 
-  The four JA functions address that gap:
+  The four DROG control actions address that gap:
 
   **Define.** Identify the consequential decisions subject to assurance and the circumstances in which AI involvement triggers the applicable controls. The relevant boundary is not the tool’s experimental or production status. It is whether AI-generated material enters the decision environment, including through distribution to someone responsible for evaluation or authorization. The institution must be able to recognize that contact rather than depend solely on a user’s characterization of AI use.
 
