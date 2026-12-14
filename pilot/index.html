@@ -1,0 +1,178 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judgment Assurance Pilot | AI Decision Governance Reference Implementation</title>
+<meta name="description" content="Practical resources for organizations exploring Judgment Assurance implementation, including evidence schema examples and decision workflow demonstrations.">
+<meta property="og:title" content="Judgment Assurance Pilot">
+<meta property="og:description" content="An open decision-governance framework for protecting human judgment in the age of AI.">
+<meta property="og:url" content="https://judgmentassurance.com/pilot/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://judgmentassurance.com/pilot/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect x='1' y='1' width='28' height='28' fill='%23F6F5F1' stroke='%23121826' stroke-width='2'/%3E%3Cpath d='M9 8v14h12' fill='none' stroke='%23121826' stroke-width='2'/%3E%3Ccircle cx='20' cy='10' r='2.5' fill='%237A5418'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#F6F5F1}
+html{scroll-behavior:smooth}
+a{color:#24477A;text-decoration:none}a:hover{color:#121826;text-decoration:underline}
+input,textarea{font:inherit}
+@media (max-width:640px){header nav{gap:14px 20px !important}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #121826; background: #F6F5F1; min-width: 0">
+<header style="border-bottom: 1px solid #D9D6CC; background: #F6F5F1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; align-items: center; gap: 12px; color: #121826">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" fill="none" stroke="#121826" stroke-width="2"></rect><path d="M9 8v14h12" fill="none" stroke="#121826" stroke-width="2"></path><circle cx="20" cy="10" r="2.5" fill="#7A5418"></circle></svg>
+<span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Judgment Assurance<sup style="font-size: 10px; font-weight: 400">TM</sup></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="/#framework" style="color: #121826">Framework</a>
+<a href="/#documents" style="color: #121826">Documents</a>
+<a href="/#tools" style="color: #121826">Tools</a>
+<a href="/#publications" style="color: #121826">Publications</a>
+<a href="/#contact" style="color: #121826">Contact</a>
+<a href="https://doi.org/10.5281/zenodo.20139915" style="background: #24477A; color: #FFFFFF; padding: 12px 18px; min-height: 20px">Start here</a>
+</nav>
+</div>
+</header>
+<section style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 64px">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">Reference implementation</p>
+<h1 style="margin: 0 0 20px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(44px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.02em">Who Decided?</h1>
+<p style="margin: 0 0 32px; font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; max-width: 820px">When AI influences, executes, or acts within a consequential workflow, accountability still belongs to the organization and its people.</p>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px"><p style="margin: 0 0 16px">Judgment Assurance is a decision governance framework for making human judgment in AI-mediated consequential decisions explicit, evidenced, and institutionally accountable.</p>
+<p style="margin: 0 0 16px">It applies whether AI recommends an outcome, executes a decision automatically, or acts across a sequence of steps.</p>
+<p style="margin: 0 0 16px">For the complete framework and underlying theory, read the <a href="https://doi.org/10.5281/zenodo.18216166">JA whitepaper</a> or explore the document suite on the <a href="/#documents">home page</a>.</p></div>
+</section>
+
+<section style="border-top: 1px solid #D9D6CC">
+<div style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1.5 1 520px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">See it in action</p>
+<h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15">A lending decision in six steps</h2>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px"><p style="margin: 0 0 16px">The demo walks through a lending decision in six steps.</p>
+<p style="margin: 0 0 16px">First, an authorized owner defines the Envelope: the conditions under which the system may operate, the limits of its delegated authority, and the circumstances that require human intervention.</p>
+<p style="margin: 0 0 16px">A case then enters the workflow and is evaluated against those boundaries.</p>
+<p style="margin: 0 0 16px">Some cases may fall within previously authorized parameters and execute automatically. In those cases, the system records the governing Envelope, the relevant inputs, and the action taken.</p>
+<p style="margin: 0 0 16px">Other cases require human judgment. In that branch, the AI may recommend an outcome, but the recommendation is not itself the final decision. An authorized person must accept, modify, or reject it and record the basis for that judgment.</p>
+<p style="margin: 0 0 16px"><strong>Tier A</strong> reasoning captures straightforward, observable judgment: the score was consistent with policy, required information was present, and no disqualifying conditions appeared.</p>
+<p style="margin: 0 0 16px"><strong>Tier B</strong> reasoning captures the harder judgment: relevant context the system could not access, an unusual regulatory constraint, conflicting evidence, relationship history, or another factor requiring analysis beyond the model output.</p>
+<p style="margin: 0 0 16px">A free text field is available to capture other relevant context or information.</p>
+<p style="margin: 0 0 16px">Once completed, the decision record is sealed with a cryptographic hash so that later alteration becomes detectable.</p>
+<p style="margin: 0 0 16px">Once many decision records accumulate, Guard examines them at population scale.</p>
+<p style="margin: 0 0 16px">That broader view can surface patterns no isolated record reveals: reviewers whose conduct is consistent with rubber-stamping, changes in override behavior following a model update, high-risk cases supported only by generic narratives, recurring boundary exceptions, or other signals that warrant further investigation.</p>
+<p style="margin: 0 0 16px">That is where governance becomes auditable across the system rather than only within a single case.</p></div>
+</div>
+<aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; align-self: flex-start">
+<div style="background: #FFFFFF; border: 1px solid #D9D6CC; padding: 24px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #7A5418; margin-bottom: 10px">STEP 1</div><div style="font-size: 18px; font-weight: 600; margin-bottom: 8px">Define the Envelope</div><div style="font-size: 15px; line-height: 1.6; color: #3E4656">Establish the conditions for automation and human intervention.</div></div>
+<div style="background: #FFFFFF; border: 1px solid #D9D6CC; padding: 24px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #7A5418; margin-bottom: 10px">STEP 6</div><div style="font-size: 18px; font-weight: 600; margin-bottom: 8px">Examine the Population</div><div style="font-size: 15px; line-height: 1.6; color: #3E4656">Surface review patterns, drift, and control weaknesses across accumulated records.</div></div>
+<a href="https://judgmentassurance.github.io/ja-es/" style="background: #24477A; color: #FFFFFF; padding: 16px 24px; font-weight: 600; font-size: 16px; display: inline-block; text-align: center">Try the Interactive Demo</a>
+</aside>
+</div>
+</section>
+
+<section style="background: #14213A; color: #E9ECF2">
+<div style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 88px">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418; color: #D9B26A">Agentic systems</p>
+<h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15; color: #FFFFFF">Built for More Than Recommendations</h2>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px; color: #C9D1DE"><p style="margin: 0 0 16px">Agentic systems are AI systems authorized to pursue an objective through a sequence of actions, tool uses, and intermediate choices—not merely produce a single recommendation.</p>
+<p style="margin: 0 0 16px">As that authority expands, the Envelope governs not only what the system may decide, but what it may do, which tools it may use, and when it must stop or return control to a human.</p></div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 88px">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">The discipline</p>
+<h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15">Built on Four Principles</h2>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px; margin-bottom: 40px"><p style="margin: 0 0 16px">Judgment Assurance operationalizes a four-step decision-governance discipline: <strong>Define, Record, Own, and Guard.</strong></p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #D9D6CC; border: 1px solid #D9D6CC">
+<div style="background: #FFFFFF; padding: 32px 28px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; font-weight: 600; color: #7A5418; line-height: 1">D</div>
+<h3 style="margin: 20px 0 14px; font-size: 20px; font-weight: 600">Define</h3>
+<div style="font-size: 15px; line-height: 1.65; color: #3E4656"><p style="margin: 0 0 12px">Establish the Envelope: who owns the workflow, what the system may recommend, decide, or do, which tools and data it may use, and when human intervention is required.</p>
+<p style="margin: 0 0 12px">The Envelope determines what the system may decide, what it may do, and when a human must intervene.</p></div>
+</div><div style="background: #FFFFFF; padding: 32px 28px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; font-weight: 600; color: #7A5418; line-height: 1">R</div>
+<h3 style="margin: 20px 0 14px; font-size: 20px; font-weight: 600">Record</h3>
+<div style="font-size: 15px; line-height: 1.65; color: #3E4656"><p style="margin: 0 0 12px">Capture the recommendation, automated action, or human judgment together with the governing Envelope and relevant evidence.</p>
+<p style="margin: 0 0 12px">In agentic workflows, the same discipline extends to the objective assigned, actions taken, tools invoked, limits encountered, and points of escalation or human intervention.</p>
+<p style="margin: 0 0 12px">For human-reviewed matters, the record shows who exercised judgment and why.</p>
+<p style="margin: 0 0 12px">For automated matters, it shows which preauthorized condition permitted execution.</p>
+<p style="margin: 0 0 12px">For agentic matters, it can capture the objective assigned, the actions taken, the tools invoked, the limits encountered, and the point at which escalation occurred.</p>
+<p style="margin: 0 0 12px">This is the <strong>Atomic Unit</strong> of Judgment Assurance: an attributable record showing how delegated or exercised authority was used in a particular case.</p></div>
+</div><div style="background: #FFFFFF; padding: 32px 28px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; font-weight: 600; color: #7A5418; line-height: 1">O</div>
+<h3 style="margin: 20px 0 14px; font-size: 20px; font-weight: 600">Own</h3>
+<div style="font-size: 15px; line-height: 1.65; color: #3E4656"><p style="margin: 0 0 12px">Attribute the workflow, system activity, and any human judgment to the authority responsible for them.</p>
+<p style="margin: 0 0 12px">Every record identifies the system involved, the governing Envelope, and the human or organizational authority responsible for the workflow.</p>
+<p style="margin: 0 0 12px">Accountability is not left in a policy document. It is embedded in the evidence itself.</p></div>
+</div><div style="background: #FFFFFF; padding: 32px 28px">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; font-weight: 600; color: #7A5418; line-height: 1">G</div>
+<h3 style="margin: 20px 0 14px; font-size: 20px; font-weight: 600">Guard</h3>
+<div style="font-size: 15px; line-height: 1.65; color: #3E4656"><p style="margin: 0 0 12px">Examine accumulated records at population scale for automation bias, model drift, weak reasoning, recurring exceptions, boundary pressure, anomalous tool use, and failed escalation.</p>
+<p style="margin: 0 0 12px">Guard can also support two distinct forms of control testing.</p>
+<p style="margin: 0 0 12px"><strong>Blind reviews</strong> withhold the AI recommendation from the human reviewer, allowing the organization to test whether the reviewer reaches an independent judgment or has become overly dependent on the system output.</p>
+<p style="margin: 0 0 12px"><strong>Seeded test cases</strong> introduce known cases into the workflow to test whether the system and review process correctly identify expected approvals, rejections, escalations, false positives, and false negatives.</p>
+<p style="margin: 0 0 12px">Together, these controls test both the independence of human judgment and the performance of the decision system when its controls are actually challenged.</p>
+<p style="margin: 0 0 12px">This is where structured governance stops being theater and becomes auditable.</p></div>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #D9D6CC; background: #EFEDE6">
+<div style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1.3 1 480px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">JA-ES</p>
+<h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15">Built on Open Schemas</h2>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px"><p style="margin: 0 0 16px">JA-ES is an openly licensed JSON Schema suite for structuring governance boundaries, human-reviewed decisions, and automated execution evidence.</p>
+<p style="margin: 0 0 16px">The current schemas support:</p></div>
+<ul style="margin: 0 0 24px; padding-left: 20px; font-size: 16px; line-height: 1.7; color: #121826"><li>Governance judgment records establishing an authorized Envelope</li><li>Case-level human judgment records</li><li>Auto-execution logs linked to the boundary that authorized them</li><li>Structured Tier A and Tier B reasoning</li><li>Evidence showing why a case was routed to human review</li><li>Permitted and prohibited automated actions</li><li>Escalation and ownership metadata</li><li>Tamper-evident record integrity and chain linkage</li><li>Probe metadata that can support controlled Guard testing</li></ul>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px"><p style="margin: 0 0 16px">JA-ES includes a verifier for confirming record integrity and a test suite containing valid and invalid examples.</p>
+<p style="margin: 0 0 16px">The current release focuses on decision evidence and bounded automated execution. The broader Judgment Assurance framework also applies to agentic and multi-step workflows, where future or domain-specific schemas can capture objectives, action chains, tool use, intervention points, and escalation behavior.</p>
+<p style="margin: 0 0 16px">Everything is licensed under <strong>CC BY 4.0.</strong></p></div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; align-self: flex-start">
+<a href="https://github.com/judgmentassurance/ja-es" style="display: block; background: #FFFFFF; border: 1px solid #D9D6CC; padding: 24px; color: #121826"><div style="font-size: 13px; color: #5A6273; margin-bottom: 6px">GitHub repository</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #24477A">github.com/judgmentassurance/ja-es</div></a>
+<a href="https://doi.org/10.5281/zenodo.21501112" style="display: block; background: #FFFFFF; border: 1px solid #D9D6CC; padding: 24px; color: #121826"><div style="font-size: 13px; color: #5A6273; margin-bottom: 6px">Zenodo DOI</div><div style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #24477A">10.5281/zenodo.21501112</div></a>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3E4656">You may fork, modify, and integrate the schemas into your own systems. There are no proprietary licensing restrictions and no vendor lock-in.</p>
+</div>
+</div>
+</section>
+
+<section id="feedback" style="max-width: 1200px; margin: 0 auto; padding-left: clamp(20px, 4vw, 48px); padding-right: clamp(20px, 4vw, 48px); padding-top: 88px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 340px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">Feedback</p>
+<h2 style="margin: 0 0 24px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15">Share Your Feedback</h2>
+<div style="font-size: 17px; line-height: 1.7; color: #3E4656; max-width: 760px"><p style="margin: 0 0 16px">Judgment Assurance is an open framework, and practical feedback is part of how it improves.</p>
+<p style="margin: 0 0 16px">Tell us what was clear, what was missing, where the framework may be useful, or where it does not yet fit the realities of your work.</p></div>
+</div>
+<form action="[FORM ENDPOINT]" method="POST" style="flex: 1.2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<input type="hidden" name="source" value="pilot page feedback">
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Name<input type="text" name="name" style="padding: 13px 14px; border: 1px solid #B9B5A9; background: #FFFFFF; font-size: 16px"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Email<input type="email" name="email" required style="padding: 13px 14px; border: 1px solid #B9B5A9; background: #FFFFFF; font-size: 16px"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Your feedback<textarea name="message" rows="6" required style="padding: 13px 14px; border: 1px solid #B9B5A9; background: #FFFFFF; font-size: 16px; resize: vertical"></textarea></label>
+<button type="submit" style="align-self: flex-start; background: #24477A; color: #FFFFFF; border: 0; padding: 16px 28px; font-size: 16px; font-weight: 600; cursor: pointer">Send feedback</button>
+</form>
+</section>
+<footer style="background: #121826; color: #AEB8C8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.6">
+<div style="min-width: 0">
+<div style="font-family: 'Source Serif 4', Georgia, serif; font-size: 19px; font-weight: 600; color: #FFFFFF; margin-bottom: 8px">Judgment Assurance Institute, LLC</div>
+<div>Education and research on governing human judgment in AI-mediated decisions.</div>
+</div>
+<div style="min-width: 0; max-width: 460px">
+<div>© 2026 Judgment Assurance Institute, LLC. All rights reserved.</div>
+<div>JUDGMENT ASSURANCE is a trademark of Judgment Assurance Institute, LLC. Framework documents are freely available; the JA-ES schema is licensed CC BY 4.0.</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
