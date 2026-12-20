@@ -8,8 +8,8 @@
   title: Who Decided?
   summary: Accountability for AI-informed decisions, written for the professional liability market.
   url: ""
-- outlet: SSRN working paper
-  year: "2025"
-  title: Judgment Assurance whitepaper
-  summary: The founding paper for the framework, abstract 5954659.
-  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5954659
+- outlet: Zenodo working paper
+  year: "2026"
+  title: "Judgment Assurance: Governing Institutional Judgment in AI-Mediated Decision-Making"
+  summary: The founding paper for the framework, first released on SSRN in December 2025.
+  url: https://doi.org/10.5281/zenodo.18216166
