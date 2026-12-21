@@ -1,3 +1,8 @@
+- outlet: AICPA comment letter
+  year: "2026"
+  title: "Comment Letter on the Proposed 2027 SOC 2 Trust Services Criteria and Description Criteria"
+  summary: Submitted to the AICPA SOC 2 Working Group. Proposes points of focus on evidencing human review of AI outputs and on authorizing AI agents to act without review.
+  url: https://doi.org/10.5281/zenodo.25468888
 - outlet: Corporate Compliance Insights
   year: "2026"
   title: "Policy Is Not Evidence: What AI Governance Has to Produce on Demand"
