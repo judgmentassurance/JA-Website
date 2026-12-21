@@ -10,6 +10,9 @@
 - title: JA Architecture
   description: The five layers and the DROG actions in full.
   doi: 10.5281/zenodo.20138997
+- title: JA Agentic Envelope Architecture
+  description: How the architecture extends to AI agents acting inside owner-defined envelopes.
+  doi: 10.5281/zenodo.22796523
 - title: JA Minimum Control Standard
   description: The controls an organization must have in place.
   doi: 10.5281/zenodo.20029971
