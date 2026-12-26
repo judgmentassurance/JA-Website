@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article>
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px clamp(20px, 4vw, 48px) 96px">
+<p style="margin: 0 0 40px; font-size: 15px"><a href="/tracker/">AI Governance Liability Tracker</a></p>
+{% if page.doc_type and page.doc_type != "" %}<p style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #7A5418">{{ page.doc_type }}</p>{% endif %}
+<h1 style="margin: 0 0 12px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: clamp(28px, 3.2vw, 38px); line-height: 1.15; max-width: 900px">{{ page.title }}</h1>
+<p style="margin: 0 0 40px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #5A6273; line-height: 1.6">{{ page.court_line }}</p>
+<div style="display: flex; flex-direction: column; gap: 36px; max-width: 820px">
+<section><h2 style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5A6273">What Happened</h2><div class="prose" style="font-size: 17px; line-height: 1.7; color: #121826">{{ page.happened | markdownify }}</div></section>
+<section><h2 style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5A6273">Why It Matters</h2><div class="prose" style="font-size: 17px; line-height: 1.7; color: #121826">{{ page.matters | markdownify }}</div></section>
+<section style="border-left: 3px solid #7A5418; padding-left: 24px"><h2 style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5A6273; color: #7A5418">JA Relevance</h2><div class="prose" style="font-size: 17px; line-height: 1.7; color: #121826">{{ page.relevance | markdownify }}</div></section>
+{% if page.sources and page.sources.size > 0 %}<section><h2 style="margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #5A6273">Sources</h2><ul style="margin: 0; padding-left: 20px; font-size: 15px; line-height: 1.7">{% for s in page.sources %}<li><a href="{{ s.url }}">{{ s.label }}</a></li>{% endfor %}</ul></section>{% endif %}
+</div>
+<p style="margin: 40px 0 0; font-size: 15px"><a href="/tracker/">See all tracker entries</a></p>
+<p style="margin: 16px 0 0; font-size: 14px; color: #5A6273">Edited by <a href="/about/">Justin Kavalir</a>, attorney and CPA, Judgment Assurance Institute.</p>
+</div>
+</article>

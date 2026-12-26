@@ -1,0 +1,13 @@
+{% if page.page_title %}{% assign t = page.page_title %}{% elsif page.collection == "cases" %}{% assign t = page.title | append: " | AI Governance Liability Tracker" %}{% else %}{% assign t = page.title | append: " | Judgment Assurance" %}{% endif %}{% if page.collection == "cases" %}{% assign d = page.happened | markdownify | strip_html | normalize_whitespace | truncate: 158 %}{% else %}{% assign d = page.description | default: page.summary %}{% endif %}{% assign u = page.url | replace: "index.html", "" | prepend: site.url %}<title>{{ t | escape }}</title>
+<meta name="description" content="{{ d | escape }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ d | escape }}">
+<meta property="og:url" content="{{ u }}">
+<meta property="og:type" content="{% if page.collection %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="Judgment Assurance">
+<link rel="canonical" href="{{ u }}">
+{% if page.collection == "publications" and page.doi and page.doi != "" %}<meta name="citation_title" content="{{ page.title | escape }}">
+<meta name="citation_author" content="Kavalir, Justin">
+<meta name="citation_publication_date" content="{{ page.date | date: "%Y/%m/%d" }}">
+<meta name="citation_doi" content="{{ page.doi }}">
+{% endif %}{% include schema-org.html %}
