@@ -1,7 +1,25 @@
 title: Judgment Assurance
+url: https://judgmentassurance.com
 ga_id: G-643HSF7ETT
+# Optional: your ORCID number, like 0000-0002-1825-0097
+orcid: ""
 collections:
   cases:
-    output: false
+    output: true
+    permalink: /tracker/:name/
+  publications:
+    output: true
+    permalink: /publications/:name/
+defaults:
+  - scope:
+      path: ""
+      type: cases
+    values:
+      layout: case
+  - scope:
+      path: ""
+      type: publications
+    values:
+      layout: publication
 exclude:
   - README.md

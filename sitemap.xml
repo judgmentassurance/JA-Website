@@ -1,0 +1,8 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign paths = "/,/about/,/publications/,/tracker/,/pilot/" | split: "," %}{% for p in paths %}<url><loc>{{ site.url }}{{ p }}</loc></url>
+{% endfor %}{% for c in site.cases %}<url><loc>{{ site.url }}{{ c.url }}</loc></url>
+{% endfor %}{% for p in site.publications %}<url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{% endfor %}</urlset>

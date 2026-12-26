@@ -85,24 +85,57 @@ content:
     type: string
 - name: publications
   label: Publications
-  type: file
-  path: _data/publications.yml
-  list: true
+  type: collection
+  path: _publications
+  filename: '{fields.link_name}.md'
+  view:
+    fields:
+    - title
+    - date
+    primary: title
+    sort:
+    - date
+    default:
+      sort: date
+      order: desc
   fields:
+  - name: title
+    label: Title (exactly as published)
+    type: string
+    required: true
+  - name: link_name
+    label: Link name (lowercase words with hyphens, e.g. policy-is-not-evidence)
+    type: string
+    required: true
   - name: outlet
     label: Outlet
     type: string
     required: true
-  - name: year
-    label: Year
-    type: string
-  - name: title
-    label: Title
-    type: string
+  - name: date
+    label: Date published
+    type: date
     required: true
   - name: summary
-    label: One-line summary
+    label: One-line summary (shown on cards and in search results)
     type: string
-  - name: url
-    label: Link
+  - name: abstract
+    label: Abstract (leave a blank line between paragraphs)
+    type: text
+  - name: link
+    label: Link to the full piece
+    type: string
+  - name: link_label
+    label: Button text (e.g. Read at Corporate Compliance Insights)
+    type: string
+  - name: doi
+    label: DOI, if any (just the number, like 10.5281/zenodo.20139915)
+    type: string
+  - name: publisher
+    label: Publisher, if different from outlet (e.g. Zenodo)
+    type: string
+  - name: schema_type
+    label: Type (ScholarlyArticle for papers, otherwise leave blank)
+    type: string
+  - name: keywords
+    label: Keywords, separated by commas
     type: string
